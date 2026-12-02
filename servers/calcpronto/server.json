@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.remidb1910-max/calcpronto",
+  "title": "CalcPronto: exact calculators (tax, payroll, loans, VAT, EU261)",
+  "description": "34 exact calculators: French and EU payroll and tax, loans, VAT, Schengen, EU261, crew duty limits.",
+  "version": "0.1.0",
+  "websiteUrl": "https://calcpronto.com/en/ai/",
+  "repository": {
+    "url": "https://github.com/remidb1910-max/aviation-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.calcpronto.com/mcp"
+    }
+  ]
+}

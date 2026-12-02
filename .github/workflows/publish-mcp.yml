@@ -29,5 +29,6 @@ jobs:
         run: |
           for dir in servers/*/; do
             echo "Publishing $dir"
-            (cd "$dir" && "$GITHUB_WORKSPACE/mcp-publisher" validate && "$GITHUB_WORKSPACE/mcp-publisher" publish)
+            # A version already in the registry is refused: keep going so a new server next to it is still published.
+            (cd "$dir" && "$GITHUB_WORKSPACE/mcp-publisher" validate && "$GITHUB_WORKSPACE/mcp-publisher" publish) || echo "::warning::$dir was not published (already in the registry at this version?)"
           done
