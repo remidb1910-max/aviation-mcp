@@ -10,7 +10,7 @@ Deterministic aviation rule calculators for AI agents, built by an airline pilot
 
 ## Also on CalcPronto
 
-The same engines run on [CalcPronto](https://calcpronto.com/en/), next to 30 other exact calculators: net pay in France, Germany, the UK, Spain, Italy, Belgium, the Netherlands and Switzerland, French income tax, loans and mortgages, notary fees, rental yield, EU VAT, the Schengen 90/180 rule and business days in 33 countries:
+The same engines run on [CalcPronto](https://calcpronto.com/en/), next to some 90 other exact calculators for 13 countries: net pay in France, Germany, Austria, the UK, Ireland, Spain, Italy, Portugal, Belgium, the Netherlands, Luxembourg, Switzerland and Canada, income tax, property purchase taxes, severance pay, loans and mortgages, EU VAT, the Schengen 90/180 rule and business days in 33 countries:
 
 - **Free web calculators**, no sign-up: for example the [flight delay compensation calculator (EU261 / UK261)](https://calcpronto.com/en/flight-delay-compensation/).
 - **One connector for Claude and other AI assistants**: `https://mcp.calcpronto.com/mcp` (Google sign-in, 25 free credits, then prepaid credits). It bundles the three aviation servers above with all the other calculators. [How to connect it](https://calcpronto.com/en/ai/).
